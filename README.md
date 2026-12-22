@@ -9,3 +9,9 @@ higher than the installed and upstream versions, so fixes reach the app without 
 
 To publish a fix: bump `version` inside the plugin file and in `index.json`, then push to `main`.
 This folder mirrors `www/patches` in the app repository.
+
+## Site scanner
+`engines.js` holds the engines the app uses to read novel sites it finds by itself, and `sites.json` the addresses it
+looks at (`skip` lists sites it must leave alone, for example because the owner asked). When `ENGINES_VERSION` is raised,
+every source the scanner made uses the new engine. The engines follow the plugin templates of
+[LNReader](https://github.com/LNReader/lnreader-plugins) (MIT).
