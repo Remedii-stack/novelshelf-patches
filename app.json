@@ -1,0 +1,22 @@
+{
+  "releases": [
+    {
+      "version": "1.1",
+      "date": "2026-12-23",
+      "new": [
+        "Notifications for new chapters, also while the app is closed. Switch them on in Settings, Library.",
+        "Read aloud keeps going with the screen off, with play and pause in the notification.",
+        "Turn pages like in a real book, or let the next chapter follow on by itself. Tap Aa while reading, then Reading mode.",
+        "Hold a word to see its meaning, translate it, or replace a name in the whole novel.",
+        "A novel can have its own font, text size and theme. Tap Aa, then Only for this novel.",
+        "Automatic backups, daily or weekly. See Settings, Backup & import.",
+        "Find novels you added from two sources and merge them into one.",
+        "The app tells you when a new version is ready, and what is in it."
+      ],
+      "fixed": [
+        "Read aloud made no sound on Android.",
+        "Reading progress could end up on the wrong chapter when you left one quickly, and was not saved during auto-scroll."
+      ]
+    }
+  ]
+}

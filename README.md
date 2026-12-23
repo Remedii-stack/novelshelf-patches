@@ -15,3 +15,7 @@ This folder mirrors `www/patches` in the app repository.
 looks at (`skip` lists sites it must leave alone, for example because the owner asked). When `ENGINES_VERSION` is raised,
 every source the scanner made uses the new engine. The engines follow the plugin templates of
 [LNReader](https://github.com/LNReader/lnreader-plugins) (MIT).
+
+## Versions of the app
+`app.json` lists the versions of the app, newest first, with what is new and fixed in each. The app shows this in a pop-up when
+the list has a newer version than its own, so the file is only replaced once the new APK can be downloaded.
