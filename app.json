@@ -1,6 +1,15 @@
 {
   "releases": [
     {
+      "version": "1.1.1",
+      "date": "2026-12-24",
+      "new": [],
+      "fixed": [
+        "Sites such as LibRead asked for verification again each time you opened the app. A check you pass now still counts after the app is closed.",
+        "After you pass a check during a library update, the novels that were waiting for it are updated right away."
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-23",
       "new": [
