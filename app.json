@@ -1,6 +1,19 @@
 {
   "releases": [
     {
+      "version": "1.1.2",
+      "date": "2026-12-25",
+      "new": [
+        "The verification window can show what happened so far, to find out why a site keeps asking."
+      ],
+      "fixed": [
+        "Sites such as LibRead could ask for verification again right after you passed it. The app now goes on from the page you verified in, and asks these sites for one page at a time.",
+        "A check only counts as passed once the site has really opened. Before, tapping Done too early looked like a pass.",
+        "A library update no longer opens the verification window or its messages over a chapter you are reading. A bar in the Library offers it instead.",
+        "When novels cannot be checked, the app says why."
+      ]
+    },
+    {
       "version": "1.1.1",
       "date": "2026-12-24",
       "new": [],
